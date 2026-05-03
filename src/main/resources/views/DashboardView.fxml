@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.sems.controller.DashboardController">
+   <top>
+      <HBox alignment="CENTER_LEFT" spacing="20.0" styleClass="top-bar" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="10.0" left="20.0" right="20.0" top="10.0"/>
+         </padding>
+         <children>
+            <Label fx:id="welcomeLabel" text="Welcome" styleClass="title-label"/>
+            <HBox HBox.hgrow="ALWAYS"/>
+            <Button fx:id="logoutButton" text="Logout" onAction="#handleLogout" styleClass="danger-button"/>
+         </children>
+      </HBox>
+   </top>
+   <left>
+      <VBox spacing="5.0" styleClass="sidebar" prefWidth="200.0" BorderPane.alignment="TOP_LEFT">
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0"/>
+         </padding>
+         <children>
+            <Label text="Navigation" styleClass="form-label"/>
+            <Button fx:id="navEquipmentBtn" text="Equipment" onAction="#handleNavigateToEquipment" maxWidth="Infinity" styleClass="sidebar-button"/>
+            <Button fx:id="navRequestsBtn" text="Requests" onAction="#handleNavigateToRequests" maxWidth="Infinity" styleClass="sidebar-button"/>
+            <Button fx:id="navIssueReturnBtn" text="Issue / Return" onAction="#handleNavigateToIssueReturn" maxWidth="Infinity" styleClass="sidebar-button"/>
+            <Button fx:id="navMaintenanceBtn" text="Maintenance" onAction="#handleNavigateToMaintenance" maxWidth="Infinity" styleClass="sidebar-button"/>
+            <Button fx:id="navReportsBtn" text="Reports" onAction="#handleNavigateToReports" maxWidth="Infinity" styleClass="sidebar-button"/>
+            <Button fx:id="navUserManagementBtn" text="User Management" onAction="#handleNavigateToUserManagement" maxWidth="Infinity" styleClass="sidebar-button"/>
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <VBox fx:id="contentArea" alignment="CENTER" spacing="10.0" styleClass="content-area" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+         </padding>
+      </VBox>
+   </center>
+</BorderPane>
